@@ -1,2 +1,2 @@
-New file in featureA
+(modified)New file in featureA
 User registration implemented
