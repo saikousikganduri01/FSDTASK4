@@ -1,1 +1,1 @@
-prin('Buggy line')
+print('Buggy line')
